@@ -1,0 +1,15 @@
+/dist/
+/obj/
+/bin/
+/.vs/
+/verification/lab/
+/verification/v16/publish/
+*.cok
+*.cok.cid
+*.dll
+*.log
+*.csv
+*.pdb
+*.dmp
+*.zip
+*.nupkg
